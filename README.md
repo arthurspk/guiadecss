@@ -353,6 +353,7 @@ CSS é uma das áreas em que a IA mais erra "com confiança": ela sugere proprie
 - [21st.dev](https://21st.dev/) — Biblioteca de componentes de UI geradas com IA, com o CSS/Tailwind pronto para copiar.
 - [Galileo AI](https://galileo.ai/) — Gera telas de interface a partir de um prompt, útil para explorar layouts antes de escrever o CSS.
 - [Relume](https://relume.io/) — Gera wireframes e componentes de site com IA, exportáveis com estilos prontos.
+- [Kite (kite.new)](https://kite.new/) — Ferramenta de design que seus agentes de IA e seu time compartilham: Claude, ChatGPT, Cursor e Codex se conectam via MCP hospedado e desenham camadas editáveis no mesmo arquivo; exporta HTML/React/Tailwind; plano gratuito.
 - [Uilabs](https://uilabs.dev/) — Coleção de componentes de UI abertos, com variações geradas para estudar padrões de CSS.
 
 ## 💼 Carreira e vagas
